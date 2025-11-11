@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <h1 id="title">ytsurfer</h1>
+      </div>
+  
+    </header>
+    
+    <main>
+      <div class="media-player">
+        <div class="player-container">
+          <div id="video-placeholder" style="display: none;">
+            <p>Enter a YouTube URL to play video</p>
+          </div>
+          <div id="youtube-player"></div>
+        </div>
+        
+        <div class="controls">
+          <button id="play-btn">Reroll</button>
+
+        </div>
+      </div>
+    </main>
+    
+    <!-- YouTube IFrame API -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
